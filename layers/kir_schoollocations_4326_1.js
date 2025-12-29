@@ -1,0 +1,1 @@
+var json_kir_schoollocations_4326_1 = {"type":"FeatureCollection","name":"kir_schoollocations_4326_1","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
